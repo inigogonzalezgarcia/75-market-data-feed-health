@@ -1,0 +1,9 @@
+Start,Source,Component,DurationS,Event,Note
+2026-12-01 10:42:07,Bloomberg,bpipe-mad-01,48,Disconnect,Connection to the Bloomberg data centre lost; reconnected
+2026-12-02 14:31:55,Bloomberg,bpipe-mad-01,112,Disconnect,Connection to the Bloomberg data centre lost; reconnected
+2026-12-03 06:30:00,LSEG,ads-mad-02,240,Restart,Planned restart after the watch list change
+2026-12-03 11:15:20,LSEG,ads-mad-02,22,Disconnect,Lost the upstream connection to the ADH; consumers moved to ads-mad-01
+2026-12-03 15:58:41,Bloomberg,bpipe-mad-01,37,Disconnect,Connection to the Bloomberg data centre lost; reconnected
+2026-12-04 16:40:03,LSEG,ads-mad-02,19,Disconnect,Lost the upstream connection to the ADH; consumers moved to ads-mad-01
+2026-12-05 03:00:00,Bloomberg,bpipe-mad-01,300,Restart,Weekend patching
+2026-12-07 09:06:12,Bloomberg,bpipe-mad-01,64,Disconnect,Connection to the Bloomberg data centre lost; reconnected

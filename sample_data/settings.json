@@ -1,0 +1,41 @@
+{
+  "organisation": "Woodgrove Securities",
+  "review": "2026-12-08 07:30:00",
+  "market_hours": "08:00-18:00",
+  "stale_gap_min": 10.0,
+  "frozen_amber_min": 30.0,
+  "frozen_red_min": 60.0,
+  "latency_p99_amber_ms": 250.0,
+  "latency_p99_red_ms": 1000.0,
+  "latency_days": 2,
+  "latency_rise_pct": 50.0,
+  "crossed_amber": 10,
+  "drops_red": 3,
+  "failover_s": 30.0,
+  "unused_days": 30,
+  "components": {
+    "LSEG": [
+      "ads-mad-01",
+      "ads-mad-02"
+    ],
+    "Bloomberg": [
+      "bpipe-mad-01"
+    ]
+  },
+  "score_amber": 95.0,
+  "score_red": 90.0,
+  "previous_score": 86.2,
+  "owners": {
+    "market_data": "Market data team",
+    "infra": "Infrastructure team",
+    "desks": "Desk heads"
+  },
+  "desk_owners": {
+    "Rates": "Head of rates",
+    "Government bonds": "Head of government bonds",
+    "Credit": "Head of credit",
+    "Equities sales": "Head of equities sales",
+    "FX": "Head of FX",
+    "Risk": "Head of risk"
+  }
+}

@@ -1,0 +1,291 @@
+Instrument,Source,Desk,Consumer,Reads30d,LastRead
+EURAB6E1Y=,LSEG,Rates,Excel RTD · rates desk,2880,2026-12-07 12:31
+EURAB6E2Y=,LSEG,Rates,Excel RTD · rates desk,2279,2026-12-07 16:28
+EURAB6E2Y=,LSEG,Rates,Rates pricer,1656,2026-12-07 11:15
+EURAB6E3Y=,LSEG,Rates,Curve builder,2564,2026-12-07 16:25
+EURAB6E4Y=,LSEG,Rates,Excel RTD · rates desk,2047,2026-12-07 16:28
+EURAB6E4Y=,LSEG,Rates,Curve builder,3017,2026-12-07 12:23
+EURAB6E4Y=,LSEG,Rates,Rates pricer,423,2026-12-07 17:42
+EURAB6E5Y=,LSEG,Rates,Rates pricer,1099,2026-12-07 08:32
+EURAB6E5Y=,LSEG,Rates,Curve builder,2449,2026-12-07 08:57
+EURAB6E6Y=,LSEG,Rates,Curve builder,3990,2026-12-07 08:12
+EURAB6E7Y=,LSEG,Rates,Rates pricer,1465,2026-12-07 13:03
+EURAB6E8Y=,LSEG,Rates,Rates pricer,3489,2026-12-07 12:30
+EURAB6E9Y=,LSEG,Rates,Rates pricer,1877,2026-12-07 14:46
+EURAB6E9Y=,LSEG,Rates,Curve builder,2273,2026-12-07 09:59
+EURAB6E9Y=,LSEG,Rates,Excel RTD · rates desk,2532,2026-12-07 13:42
+EURAB6E10Y=,LSEG,Rates,Excel RTD · rates desk,115,2026-12-07 11:42
+EURAB6E12Y=,LSEG,Rates,Rates pricer,2378,2026-12-07 16:33
+EURAB6E12Y=,LSEG,Rates,Curve builder,1908,2026-12-07 08:50
+EURAB6E15Y=,LSEG,Rates,Rates pricer,1594,2026-12-07 10:16
+EURAB6E15Y=,LSEG,Rates,Curve builder,1396,2026-12-07 11:02
+EURAB6E20Y=,LSEG,Rates,Curve builder,1341,2026-12-07 08:43
+EURAB6E20Y=,LSEG,Rates,Rates pricer,576,2026-12-07 10:42
+EURAB6E20Y=,LSEG,Rates,Excel RTD · rates desk,1627,2026-12-07 15:36
+EURAB6E25Y=,LSEG,Rates,Curve builder,3013,2026-12-07 16:15
+EURAB6E30Y=,LSEG,Rates,Excel RTD · rates desk,1458,2026-12-07 15:54
+EUREST1Y=,LSEG,Rates,Rates pricer,2053,2026-12-07 11:40
+EUREST1Y=,LSEG,Rates,Excel RTD · rates desk,118,2026-12-07 08:16
+EUREST1Y=,LSEG,Rates,Curve builder,1458,2026-12-07 11:19
+EUREST2Y=,LSEG,Rates,Rates pricer,3647,2026-12-07 15:13
+EUREST3Y=,LSEG,Rates,Excel RTD · rates desk,2178,2026-12-07 08:56
+EUREST3Y=,LSEG,Rates,Curve builder,789,2026-12-07 15:01
+EUREST3Y=,LSEG,Rates,Rates pricer,3815,2026-12-07 10:47
+EUREST5Y=,LSEG,Rates,Excel RTD · rates desk,3465,2026-12-07 10:56
+EUREST5Y=,LSEG,Rates,Rates pricer,3594,2026-12-07 15:45
+EUREST5Y=,LSEG,Rates,Curve builder,3363,2026-12-07 13:12
+EUREST7Y=,LSEG,Rates,Curve builder,568,2026-12-07 08:00
+EUREST7Y=,LSEG,Rates,Rates pricer,1437,2026-12-07 12:27
+EUREST10Y=,LSEG,Rates,Rates pricer,3572,2026-12-07 10:54
+EUREST15Y=,LSEG,Rates,Curve builder,1619,2026-12-07 09:48
+EUREST20Y=,LSEG,Rates,Curve builder,1662,2026-12-07 11:15
+EUREST20Y=,LSEG,Rates,Excel RTD · rates desk,3403,2026-12-07 12:58
+EUREST20Y=,LSEG,Rates,Rates pricer,529,2026-12-07 10:08
+EUREST30Y=,LSEG,Rates,Rates pricer,2100,2026-12-07 17:43
+EUREST30Y=,LSEG,Rates,Curve builder,3848,2026-12-07 14:31
+EUSA2 Curncy,Bloomberg,Rates,Curve builder,0,2026-09-03 15:06
+EUSA5 Curncy,Bloomberg,Rates,Curve builder,0,2026-09-27 16:42
+EUSA10 Curncy,Bloomberg,Rates,Excel RTD · rates desk,3604,2026-12-07 13:48
+EUSA30 Curncy,Bloomberg,Rates,Curve builder,0,2026-09-02 12:59
+DE2YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,3372,2026-12-07 10:29
+DE5YT=RR,LSEG,Government bonds,Bond pricer,899,2026-12-07 16:16
+DE10YT=RR,LSEG,Government bonds,Bond pricer,693,2026-12-07 15:41
+DE10YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,1629,2026-12-07 13:31
+DE30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,940,2026-12-07 10:41
+DE30YT=RR,LSEG,Government bonds,Bond pricer,763,2026-12-07 14:35
+ES2YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,2999,2026-12-07 17:21
+ES5YT=RR,LSEG,Government bonds,Bond pricer,2557,2026-12-07 14:13
+ES5YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,3323,2026-12-07 15:11
+ES10YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,389,2026-12-07 10:35
+ES30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,2774,2026-12-07 08:45
+ES30YT=RR,LSEG,Government bonds,Bond pricer,1821,2026-12-07 08:41
+IT2YT=RR,LSEG,Government bonds,Bond pricer,1782,2026-12-07 15:38
+IT2YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,2632,2026-12-07 15:20
+IT5YT=RR,LSEG,Government bonds,Bond pricer,1915,2026-12-07 16:20
+IT5YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,2054,2026-12-07 12:36
+IT10YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,727,2026-12-07 14:04
+IT10YT=RR,LSEG,Government bonds,Bond pricer,3028,2026-12-07 15:36
+IT30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,570,2026-12-07 15:36
+FR2YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,2621,2026-12-07 14:24
+FR5YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,1563,2026-12-07 14:30
+FR10YT=RR,LSEG,Government bonds,Bond pricer,746,2026-12-07 10:44
+FR30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,388,2026-12-07 13:30
+PT2YT=RR,LSEG,Government bonds,Bond pricer,790,2026-12-07 14:33
+PT5YT=RR,LSEG,Government bonds,Bond pricer,248,2026-12-07 14:57
+PT5YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,3468,2026-12-07 08:55
+PT10YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,768,2026-12-07 15:07
+PT10YT=RR,LSEG,Government bonds,Bond pricer,3892,2026-12-07 09:50
+PT30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,0,2026-10-25 13:33
+NL2YT=RR,LSEG,Government bonds,Bond pricer,3507,2026-12-07 12:56
+NL5YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,141,2026-12-07 17:15
+NL10YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,3197,2026-12-07 11:03
+NL10YT=RR,LSEG,Government bonds,Bond pricer,2988,2026-12-07 16:27
+NL30YT=RR,LSEG,Government bonds,Excel RTD · government bonds desk,0,2026-09-14 17:22
+ES0000012K38=,LSEG,Government bonds,Excel RTD · government bonds desk,721,2026-12-07 14:55
+ES0000012L29=,LSEG,Government bonds,Excel RTD · government bonds desk,3009,2026-12-07 15:50
+ES0000012L29=,LSEG,Government bonds,Bond pricer,3414,2026-12-07 16:30
+ES0000012M51=,LSEG,Government bonds,Excel RTD · government bonds desk,1277,2026-12-07 14:31
+ES0000012N35=,LSEG,Government bonds,Excel RTD · government bonds desk,3994,2026-12-07 14:29
+ES0000012N35=,LSEG,Government bonds,Bond pricer,3372,2026-12-07 15:31
+ES0000012P90=,LSEG,Government bonds,Bond pricer,488,2026-12-07 12:39
+ES0000012Q72=,LSEG,Government bonds,Excel RTD · government bonds desk,2658,2026-12-07 08:08
+ES0000012R55=,LSEG,Government bonds,Excel RTD · government bonds desk,3769,2026-12-07 09:39
+ES0000012R55=,LSEG,Government bonds,Bond pricer,1873,2026-12-07 14:05
+ES0000012S39=,LSEG,Government bonds,Bond pricer,3819,2026-12-07 15:52
+ES0000012T12=,LSEG,Government bonds,Bond pricer,315,2026-12-07 14:13
+ES0000012T12=,LSEG,Government bonds,Excel RTD · government bonds desk,3585,2026-12-07 14:46
+ES0L02701081=,LSEG,Government bonds,Excel RTD · government bonds desk,2885,2026-12-07 09:58
+ES0L02704093=,LSEG,Government bonds,Excel RTD · government bonds desk,2692,2026-12-07 08:42
+ES0L02710082=,LSEG,Government bonds,Excel RTD · government bonds desk,3826,2026-12-07 12:07
+GTDEM10Y Govt,Bloomberg,Government bonds,Bond pricer,3512,2026-12-07 12:04
+GTDEM10Y Govt,Bloomberg,Government bonds,Excel RTD · government bonds desk,3055,2026-12-07 10:14
+GTESP10Y Govt,Bloomberg,Government bonds,Excel RTD · government bonds desk,2853,2026-12-07 11:15
+GTESP10Y Govt,Bloomberg,Government bonds,Bond pricer,2962,2026-12-07 17:06
+GTITL10Y Govt,Bloomberg,Government bonds,Excel RTD · government bonds desk,0,2026-10-26 09:47
+GTFRF10Y Govt,Bloomberg,Government bonds,Excel RTD · government bonds desk,0,2026-09-18 10:42
+ITRXEBE CDSI GEN 5Y Corp,Bloomberg,Credit,Excel RTD · credit desk,2160,2026-12-07 13:52
+ITRXEXE CDSI GEN 5Y Corp,Bloomberg,Credit,Credit pricer,3509,2026-12-07 10:30
+ITRXEXE CDSI GEN 5Y Corp,Bloomberg,Credit,Excel RTD · credit desk,3664,2026-12-07 15:49
+ITRXESE CDSI GEN 5Y Corp,Bloomberg,Credit,Credit pricer,79,2026-12-07 12:27
+ITRXEUE CDSI GEN 5Y Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-10-22 13:35
+SANTAN CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,1667,2026-12-07 16:16
+BBVASM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,43,2026-12-07 16:59
+BBVASM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,1715,2026-12-07 09:13
+TELEFO CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,802,2026-12-07 14:07
+IBESM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,3535,2026-12-07 08:06
+REPSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,2031,2026-12-07 16:35
+REPSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,928,2026-12-07 10:50
+ACSSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,391,2026-12-07 09:49
+FERSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,2084,2026-12-07 12:12
+FERSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,1127,2026-12-07 14:24
+AMSSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,1790,2026-12-07 17:08
+AMSSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,1767,2026-12-07 14:06
+CABKSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,3902,2026-12-07 15:35
+CABKSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,803,2026-12-07 16:25
+NTGYSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,3977,2026-12-07 15:08
+NTGYSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Credit pricer,1170,2026-12-07 16:33
+ENGSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,441,2026-12-07 10:07
+REDSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-09-25 11:38
+ACXSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-09-10 10:29
+GRFSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-10-19 14:14
+MAPSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-09-11 16:25
+SABSM CDS EUR SR 5Y D14 Corp,Bloomberg,Credit,Excel RTD · credit desk,0,2026-09-11 16:02
+XS2204729000=,LSEG,Credit,Excel RTD · credit desk,3237,2026-12-07 11:02
+XS2204729000=,LSEG,Credit,Credit pricer,475,2026-12-07 13:19
+XS2212648001=,LSEG,Credit,Excel RTD · credit desk,2504,2026-12-07 14:03
+XS2212648001=,LSEG,Credit,Credit pricer,1215,2026-12-07 08:13
+XS2220567002=,LSEG,Credit,Excel RTD · credit desk,1878,2026-12-07 16:55
+XS2220567002=,LSEG,Credit,Credit pricer,3826,2026-12-07 13:00
+XS2228486003=,LSEG,Credit,Excel RTD · credit desk,230,2026-12-07 16:48
+XS2228486003=,LSEG,Credit,Credit pricer,570,2026-12-07 15:37
+XS2236405004=,LSEG,Credit,Excel RTD · credit desk,1316,2026-12-07 12:40
+XS2236405004=,LSEG,Credit,Credit pricer,3919,2026-12-07 17:50
+XS2244324005=,LSEG,Credit,Credit pricer,854,2026-12-07 09:17
+XS2244324005=,LSEG,Credit,Excel RTD · credit desk,797,2026-12-07 16:08
+XS2252243006=,LSEG,Credit,Excel RTD · credit desk,2887,2026-12-07 12:07
+XS2252243006=,LSEG,Credit,Credit pricer,1488,2026-12-07 12:34
+XS2260162007=,LSEG,Credit,Credit pricer,3259,2026-12-07 13:20
+XS2268081008=,LSEG,Credit,Credit pricer,2304,2026-12-07 12:49
+XS2268081008=,LSEG,Credit,Excel RTD · credit desk,826,2026-12-07 09:21
+XS2276000009=,LSEG,Credit,Excel RTD · credit desk,1573,2026-12-07 16:08
+XS2276000009=,LSEG,Credit,Credit pricer,3689,2026-12-07 09:26
+XS2283919010=,LSEG,Credit,Credit pricer,2868,2026-12-07 12:52
+XS2291838011=,LSEG,Credit,Credit pricer,1168,2026-12-07 08:38
+XS2291838011=,LSEG,Credit,Excel RTD · credit desk,1608,2026-12-07 16:13
+XS2299757012=,LSEG,Credit,Credit pricer,3353,2026-12-07 10:27
+XS2299757012=,LSEG,Credit,Excel RTD · credit desk,3054,2026-12-07 12:52
+XS2307676013=,LSEG,Credit,Excel RTD · credit desk,3246,2026-12-07 12:51
+XS2315595014=,LSEG,Credit,Excel RTD · credit desk,3816,2026-12-07 15:33
+XS2315595014=,LSEG,Credit,Credit pricer,1428,2026-12-07 14:06
+XS2323514015=,LSEG,Credit,Credit pricer,2106,2026-12-07 15:22
+XS2323514015=,LSEG,Credit,Excel RTD · credit desk,1893,2026-12-07 13:18
+XS2331433016=,LSEG,Credit,Credit pricer,1982,2026-12-07 16:59
+XS2331433016=,LSEG,Credit,Excel RTD · credit desk,3318,2026-12-07 14:00
+XS2339352017=,LSEG,Credit,Excel RTD · credit desk,1878,2026-12-07 15:01
+XS2347271018=,LSEG,Credit,Excel RTD · credit desk,2538,2026-12-07 17:05
+XS2347271018=,LSEG,Credit,Credit pricer,1977,2026-12-07 13:32
+XS2355190019=,LSEG,Credit,Excel RTD · credit desk,835,2026-12-07 08:19
+XS2355190019=,LSEG,Credit,Credit pricer,649,2026-12-07 16:23
+XS2363109020=,LSEG,Credit,Excel RTD · credit desk,2153,2026-12-07 14:25
+XS2371028021=,LSEG,Credit,Credit pricer,1332,2026-12-07 15:53
+XS2378947022=,LSEG,Credit,Credit pricer,3120,2026-12-07 14:19
+XS2386866023=,LSEG,Credit,Credit pricer,3683,2026-12-07 10:43
+XS2386866023=,LSEG,Credit,Excel RTD · credit desk,3818,2026-12-07 08:49
+XS2394785024=,LSEG,Credit,Excel RTD · credit desk,1747,2026-12-07 13:19
+XS2394785024=,LSEG,Credit,Credit pricer,2441,2026-12-07 08:10
+XS2402704025=,LSEG,Credit,Excel RTD · credit desk,1014,2026-12-07 13:40
+.IBEX,LSEG,Equities sales,Sales sheets,3606,2026-12-07 11:31
+.STOXX50E,LSEG,Equities sales,Sales sheets,339,2026-12-07 13:57
+.STOXX50E,LSEG,Equities sales,Order management,3947,2026-12-07 15:33
+.GDAXI,LSEG,Equities sales,Sales sheets,467,2026-12-07 16:25
+.GDAXI,LSEG,Equities sales,Order management,3047,2026-12-07 17:59
+.FCHI,LSEG,Equities sales,Sales sheets,269,2026-12-07 08:01
+.FTMIB,LSEG,Equities sales,Order management,0,2026-09-01 16:48
+SAN.MC,LSEG,Equities sales,Order management,983,2026-12-07 09:39
+SAN.MC,LSEG,Equities sales,Sales sheets,2287,2026-12-07 13:34
+BBVA.MC,LSEG,Equities sales,Sales sheets,1279,2026-12-07 09:54
+BBVA.MC,LSEG,Equities sales,Order management,1099,2026-12-07 08:18
+ITX.MC,LSEG,Equities sales,Sales sheets,3376,2026-12-07 11:56
+IBE.MC,LSEG,Equities sales,Order management,3820,2026-12-07 12:22
+TEF.MC,LSEG,Equities sales,Sales sheets,2614,2026-12-07 08:15
+REP.MC,LSEG,Equities sales,Sales sheets,1436,2026-12-07 15:18
+REP.MC,LSEG,Equities sales,Order management,2576,2026-12-07 13:04
+CABK.MC,LSEG,Equities sales,Order management,3596,2026-12-07 11:53
+AMS.MC,LSEG,Equities sales,Sales sheets,340,2026-12-07 12:06
+FER.MC,LSEG,Equities sales,Sales sheets,695,2026-12-07 10:53
+ACS.MC,LSEG,Equities sales,Order management,3212,2026-12-07 14:09
+ACS.MC,LSEG,Equities sales,Sales sheets,2555,2026-12-07 14:18
+ELE.MC,LSEG,Equities sales,Sales sheets,3472,2026-12-07 11:57
+NTGY.MC,LSEG,Equities sales,Order management,185,2026-12-07 09:53
+NTGY.MC,LSEG,Equities sales,Sales sheets,249,2026-12-07 13:52
+AENA.MC,LSEG,Equities sales,Order management,3765,2026-12-07 10:56
+CLNX.MC,LSEG,Equities sales,Order management,809,2026-12-07 13:28
+CLNX.MC,LSEG,Equities sales,Sales sheets,547,2026-12-07 12:00
+GRF.MC,LSEG,Equities sales,Order management,2192,2026-12-07 09:42
+GRF.MC,LSEG,Equities sales,Sales sheets,3562,2026-12-07 10:03
+MAP.MC,LSEG,Equities sales,Order management,2205,2026-12-07 09:05
+MAP.MC,LSEG,Equities sales,Sales sheets,2258,2026-12-07 13:26
+SAB.MC,LSEG,Equities sales,Order management,2322,2026-12-07 08:58
+SAB.MC,LSEG,Equities sales,Sales sheets,2481,2026-12-07 15:02
+BKT.MC,LSEG,Equities sales,Order management,696,2026-12-07 10:41
+MRL.MC,LSEG,Equities sales,Order management,2349,2026-12-07 11:51
+IAG.MC,LSEG,Equities sales,Order management,1522,2026-12-07 11:19
+ACX.MC,LSEG,Equities sales,Sales sheets,2046,2026-12-07 09:19
+ENG.MC,LSEG,Equities sales,Sales sheets,1109,2026-12-07 16:18
+RED.MC,LSEG,Equities sales,Sales sheets,226,2026-12-07 17:35
+MTS.MC,LSEG,Equities sales,Order management,3647,2026-12-07 16:29
+MTS.MC,LSEG,Equities sales,Sales sheets,579,2026-12-07 12:47
+LOG.MC,LSEG,Equities sales,Order management,1805,2026-12-07 12:33
+COL.MC,LSEG,Equities sales,Order management,3374,2026-12-07 14:37
+COL.MC,LSEG,Equities sales,Sales sheets,1668,2026-12-07 11:32
+SCYR.MC,LSEG,Equities sales,Sales sheets,3860,2026-12-07 08:10
+VIS.MC,LSEG,Equities sales,Order management,0,2026-10-27 14:25
+UNI.MC,LSEG,Equities sales,Order management,0,2026-10-14 10:41
+IDR.MC,LSEG,Equities sales,Order management,0,2026-10-09 16:02
+SLR.MC,LSEG,Equities sales,Order management,0,2026-10-23 11:20
+ANE.MC,LSEG,Equities sales,Order management,0,2026-09-27 15:18
+PUIG.MC,LSEG,Equities sales,Order management,1191,2026-12-07 08:18
+PUIG.MC,LSEG,Equities sales,Sales sheets,1060,2026-12-07 15:13
+FDR.MC,LSEG,Equities sales,Order management,0,2026-10-04 13:22
+CIE.MC,LSEG,Equities sales,Order management,0,2026-09-11 09:41
+MEL.MC,LSEG,Equities sales,Order management,0,2026-10-03 14:43
+SAN SM Equity,Bloomberg,Equities sales,Sales sheets,2501,2026-12-07 12:37
+BBVA SM Equity,Bloomberg,Equities sales,Sales sheets,165,2026-12-07 10:07
+ITX SM Equity,Bloomberg,Equities sales,Sales sheets,3415,2026-12-07 15:49
+IBE SM Equity,Bloomberg,Equities sales,Order management,3613,2026-12-07 10:33
+IBE SM Equity,Bloomberg,Equities sales,Sales sheets,481,2026-12-07 16:59
+TEF SM Equity,Bloomberg,Equities sales,Order management,2252,2026-12-07 13:56
+REP SM Equity,Bloomberg,Equities sales,Sales sheets,656,2026-12-07 14:51
+REP SM Equity,Bloomberg,Equities sales,Order management,3153,2026-12-07 15:15
+CABK SM Equity,Bloomberg,Equities sales,Order management,760,2026-12-07 10:57
+CABK SM Equity,Bloomberg,Equities sales,Sales sheets,890,2026-12-07 09:11
+AMS SM Equity,Bloomberg,Equities sales,Order management,3362,2026-12-07 15:54
+SX5E Index,Bloomberg,Equities sales,Sales sheets,2806,2026-12-07 16:40
+IBEX Index,Bloomberg,Equities sales,Order management,2598,2026-12-07 10:33
+IBEX Index,Bloomberg,Equities sales,Sales sheets,1065,2026-12-07 11:44
+EUR=,LSEG,FX,FX pricing engine,104,2026-12-07 08:08
+GBP=,LSEG,FX,FX pricing engine,838,2026-12-07 15:53
+GBP=,LSEG,FX,Excel RTD · FX desk,3720,2026-12-07 17:23
+JPY=,LSEG,FX,FX pricing engine,3608,2026-12-07 09:40
+CHF=,LSEG,FX,Excel RTD · FX desk,3201,2026-12-07 12:19
+CHF=,LSEG,FX,FX pricing engine,944,2026-12-07 13:18
+EURGBP=,LSEG,FX,Excel RTD · FX desk,3965,2026-12-07 12:57
+EURCHF=,LSEG,FX,Excel RTD · FX desk,1849,2026-12-07 10:38
+EURJPY=,LSEG,FX,FX pricing engine,1960,2026-12-07 15:17
+EURSEK=,LSEG,FX,FX pricing engine,2989,2026-12-07 13:14
+EURNOK=,LSEG,FX,FX pricing engine,58,2026-12-07 08:48
+EURNOK=,LSEG,FX,Excel RTD · FX desk,3801,2026-12-07 11:39
+EURPLN=,LSEG,FX,Excel RTD · FX desk,140,2026-12-07 14:42
+EURPLN=,LSEG,FX,FX pricing engine,3163,2026-12-07 17:01
+EUR1M=,LSEG,FX,Excel RTD · FX desk,745,2026-12-07 12:07
+EUR1M=,LSEG,FX,FX pricing engine,695,2026-12-07 12:53
+EUR2M=,LSEG,FX,Excel RTD · FX desk,2862,2026-12-07 12:20
+EUR2M=,LSEG,FX,FX pricing engine,46,2026-12-07 14:13
+EUR3M=,LSEG,FX,FX pricing engine,404,2026-12-07 13:01
+EUR6M=,LSEG,FX,FX pricing engine,3652,2026-12-07 12:28
+EUR9M=,LSEG,FX,FX pricing engine,1028,2026-12-07 15:05
+EUR9M=,LSEG,FX,Excel RTD · FX desk,1568,2026-12-07 16:10
+EUR1Y=,LSEG,FX,Excel RTD · FX desk,991,2026-12-07 09:01
+EUR1Y=,LSEG,FX,FX pricing engine,3215,2026-12-07 08:54
+EURUSD Curncy,Bloomberg,FX,Excel RTD · FX desk,2623,2026-12-07 10:18
+GBPUSD Curncy,Bloomberg,FX,FX pricing engine,1960,2026-12-07 15:47
+EURGBP Curncy,Bloomberg,FX,Excel RTD · FX desk,2526,2026-12-07 14:40
+USDJPY Curncy,Bloomberg,FX,Excel RTD · FX desk,538,2026-12-07 09:38
+USDJPY Curncy,Bloomberg,FX,FX pricing engine,1701,2026-12-07 09:48
+.V2TX,LSEG,Risk,Risk engine,1254,2026-12-07 08:36
+.V2TX,LSEG,Risk,Excel RTD · risk,3193,2026-12-07 12:39
+.VIX,LSEG,Risk,Risk engine,3570,2026-12-07 16:29
+EURIBOR3MD=,LSEG,Risk,Excel RTD · risk,727,2026-12-07 08:10
+EURIBOR3MD=,LSEG,Risk,Risk engine,2965,2026-12-07 13:33
+EURIBOR6MD=,LSEG,Risk,Excel RTD · risk,3677,2026-12-07 15:12
+EURIBOR6MD=,LSEG,Risk,Risk engine,3374,2026-12-07 16:52
+EUROSTR=,LSEG,Risk,Risk engine,446,2026-12-07 15:15
+EUROSTR=,LSEG,Risk,Excel RTD · risk,470,2026-12-07 09:49
+EUR3MDEPO=,LSEG,Risk,Risk engine,3596,2026-12-07 12:02
+EUR3MDEPO=,LSEG,Risk,Excel RTD · risk,3358,2026-12-07 09:07
+FGBLH7,LSEG,Risk,Excel RTD · risk,2693,2026-12-07 16:01
+FGBMH7,LSEG,Risk,Excel RTD · risk,3160,2026-12-07 09:07
+FGBMH7,LSEG,Risk,Risk engine,3013,2026-12-07 13:30
+V2X Index,Bloomberg,Risk,Risk engine,2429,2026-12-07 09:27
+V2X Index,Bloomberg,Risk,Excel RTD · risk,2937,2026-12-07 09:35
+VIX Index,Bloomberg,Risk,Excel RTD · risk,0,2026-09-13 14:46

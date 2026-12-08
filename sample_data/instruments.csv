@@ -1,0 +1,196 @@
+Instrument,Source,Service,Desk,Asset,Underlying,Critical,Hours,StaleAfterMin,Description
+EURAB6E1Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 1Y swap,no,,,EUR 1Y swap vs 6M
+EURAB6E2Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 2Y swap,yes,,,EUR 2Y swap vs 6M
+EURAB6E3Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 3Y swap,no,,,EUR 3Y swap vs 6M
+EURAB6E4Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 4Y swap,no,,,EUR 4Y swap vs 6M
+EURAB6E5Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 5Y swap,yes,,,EUR 5Y swap vs 6M
+EURAB6E6Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 6Y swap,no,,,EUR 6Y swap vs 6M
+EURAB6E7Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 7Y swap,no,,,EUR 7Y swap vs 6M
+EURAB6E8Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 8Y swap,no,,,EUR 8Y swap vs 6M
+EURAB6E9Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 9Y swap,no,,,EUR 9Y swap vs 6M
+EURAB6E10Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 10Y swap,yes,,,EUR 10Y swap vs 6M
+EURAB6E12Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 12Y swap,no,,,EUR 12Y swap vs 6M
+EURAB6E15Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 15Y swap,no,,,EUR 15Y swap vs 6M
+EURAB6E20Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 20Y swap,no,,,EUR 20Y swap vs 6M
+EURAB6E25Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 25Y swap,no,,,EUR 25Y swap vs 6M
+EURAB6E30Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 30Y swap,yes,,,EUR 30Y swap vs 6M
+EUREST1Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 1Y OIS,no,,,EUR 1Y €STR OIS
+EUREST2Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 2Y OIS,yes,,,EUR 2Y €STR OIS
+EUREST3Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 3Y OIS,no,,,EUR 3Y €STR OIS
+EUREST5Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 5Y OIS,no,,,EUR 5Y €STR OIS
+EUREST7Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 7Y OIS,no,,,EUR 7Y €STR OIS
+EUREST10Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 10Y OIS,yes,,,EUR 10Y €STR OIS
+EUREST15Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 15Y OIS,no,,,EUR 15Y €STR OIS
+EUREST20Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 20Y OIS,no,,,EUR 20Y €STR OIS
+EUREST30Y=,LSEG,ELEKTRON_DD,Rates,Rates,EUR 30Y OIS,no,,,EUR 30Y €STR OIS
+EUSA2 Curncy,Bloomberg,//blp/mktdata,Rates,Rates,EUR 2Y swap,no,,,EUR 2Y swap (Bloomberg)
+EUSA5 Curncy,Bloomberg,//blp/mktdata,Rates,Rates,EUR 5Y swap,no,,,EUR 5Y swap (Bloomberg)
+EUSA10 Curncy,Bloomberg,//blp/mktdata,Rates,Rates,EUR 10Y swap,no,,,EUR 10Y swap (Bloomberg)
+EUSA30 Curncy,Bloomberg,//blp/mktdata,Rates,Rates,EUR 30Y swap,no,,,EUR 30Y swap (Bloomberg)
+DE2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,DE 2Y,no,,,Bund 2Y benchmark
+DE5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,DE 5Y,no,,,Bund 5Y benchmark
+DE10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,DE 10Y,yes,,,Bund 10Y benchmark
+DE30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,DE 30Y,no,,,Bund 30Y benchmark
+ES2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,ES 2Y,no,,,Bono 2Y benchmark
+ES5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,ES 5Y,no,,,Bono 5Y benchmark
+ES10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,ES 10Y,yes,,,Bono 10Y benchmark
+ES30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,ES 30Y,no,,,Bono 30Y benchmark
+IT2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,IT 2Y,no,,,BTP 2Y benchmark
+IT5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,IT 5Y,no,,,BTP 5Y benchmark
+IT10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,IT 10Y,yes,,,BTP 10Y benchmark
+IT30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,IT 30Y,no,,,BTP 30Y benchmark
+FR2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,FR 2Y,no,,,OAT 2Y benchmark
+FR5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,FR 5Y,no,,,OAT 5Y benchmark
+FR10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,FR 10Y,no,,,OAT 10Y benchmark
+FR30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,FR 30Y,no,,,OAT 30Y benchmark
+PT2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,PT 2Y,no,,,OT 2Y benchmark
+PT5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,PT 5Y,no,,,OT 5Y benchmark
+PT10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,PT 10Y,no,,,OT 10Y benchmark
+PT30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,PT 30Y,no,,,OT 30Y benchmark
+NL2YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,NL 2Y,no,,,DSL 2Y benchmark
+NL5YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,NL 5Y,no,,,DSL 5Y benchmark
+NL10YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,NL 10Y,no,,,DSL 10Y benchmark
+NL30YT=RR,LSEG,ELEKTRON_DD,Government bonds,Government bonds,NL 30Y,no,,,DSL 30Y benchmark
+ES0000012K38=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,yes,,,Bono 30 Nov 2026
+ES0000012L29=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,yes,,,Bono 31 Oct 2027
+ES0000012M51=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 30 Apr 2029
+ES0000012N35=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 31 Jan 2031
+ES0000012P90=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 30 Jul 2034
+ES0000012Q72=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 31 Oct 2036
+ES0000012R55=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 30 Jul 2041
+ES0000012S39=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 31 Oct 2046
+ES0000012T12=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Obligación 30 Jul 2053
+ES0L02701081=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Letra 8 Jan 2027
+ES0L02704093=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Letra 9 Apr 2027
+ES0L02710082=,LSEG,ELEKTRON_DD,Government bonds,Government bonds,,no,,,Letra 8 Oct 2027
+GTDEM10Y Govt,Bloomberg,//blp/mktdata,Government bonds,Government bonds,DE 10Y,no,,,DE 10Y generic (Bloomberg)
+GTESP10Y Govt,Bloomberg,//blp/mktdata,Government bonds,Government bonds,ES 10Y,no,,,ES 10Y generic (Bloomberg)
+GTITL10Y Govt,Bloomberg,//blp/mktdata,Government bonds,Government bonds,IT 10Y,no,,,IT 10Y generic (Bloomberg)
+GTFRF10Y Govt,Bloomberg,//blp/mktdata,Government bonds,Government bonds,FR 10Y,no,,,FR 10Y generic (Bloomberg)
+ITRXEBE CDSI GEN 5Y Corp,Bloomberg,//blp/mktdata,Credit,Credit,,yes,,,iTraxx Europe Main 5Y
+ITRXEXE CDSI GEN 5Y Corp,Bloomberg,//blp/mktdata,Credit,Credit,,yes,,,iTraxx Crossover 5Y
+ITRXESE CDSI GEN 5Y Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,iTraxx Senior Financials 5Y
+ITRXEUE CDSI GEN 5Y Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,iTraxx Subordinated Financials 5Y
+SANTAN CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,SANTAN 5Y CDS
+BBVASM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,BBVASM 5Y CDS
+TELEFO CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,TELEFO 5Y CDS
+IBESM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,IBESM 5Y CDS
+REPSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,REPSM 5Y CDS
+ACSSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,ACSSM 5Y CDS
+FERSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,FERSM 5Y CDS
+AMSSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,AMSSM 5Y CDS
+CABKSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,CABKSM 5Y CDS
+NTGYSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,NTGYSM 5Y CDS
+ENGSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,ENGSM 5Y CDS
+REDSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,REDSM 5Y CDS
+ACXSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,ACXSM 5Y CDS
+GRFSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,GRFSM 5Y CDS
+MAPSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,MAPSM 5Y CDS
+SABSM CDS EUR SR 5Y D14 Corp,Bloomberg,//blp/mktdata,Credit,Credit,,no,,,SABSM 5Y CDS
+XS2204729000=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 01
+XS2212648001=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 02
+XS2220567002=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 03 (thin)
+XS2228486003=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 04
+XS2236405004=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 05
+XS2244324005=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 06 (thin)
+XS2252243006=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 07
+XS2260162007=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 08
+XS2268081008=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 09 (thin)
+XS2276000009=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 10
+XS2283919010=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 11
+XS2291838011=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 12 (thin)
+XS2299757012=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 13
+XS2307676013=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 14
+XS2315595014=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 15 (thin)
+XS2323514015=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 16
+XS2331433016=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 17
+XS2339352017=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 18 (thin)
+XS2347271018=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 19
+XS2355190019=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 20
+XS2363109020=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 21 (thin)
+XS2371028021=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 22
+XS2378947022=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 23
+XS2386866023=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,30,Corporate bond 24 (thin)
+XS2394785024=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 25
+XS2402704025=,LSEG,ELEKTRON_DD,Credit,Credit,,no,,,Corporate bond 26
+.IBEX,LSEG,ELEKTRON_DD,Equities sales,Equities,,yes,09:00-17:35,,IBEX 35
+.STOXX50E,LSEG,ELEKTRON_DD,Equities sales,Equities,,yes,09:00-17:35,,Euro Stoxx 50
+.GDAXI,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,DAX
+.FCHI,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,CAC 40
+.FTMIB,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,FTSE MIB
+SAN.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,SAN
+BBVA.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,BBVA
+ITX.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ITX
+IBE.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,IBE
+TEF.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,TEF
+REP.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,REP
+CABK.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,CABK
+AMS.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,AMS
+FER.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,FER
+ACS.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ACS
+ELE.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ELE
+NTGY.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,NTGY
+AENA.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,AENA
+CLNX.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,CLNX
+GRF.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,GRF
+MAP.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,MAP
+SAB.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,SAB
+BKT.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,BKT
+MRL.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,MRL
+IAG.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,IAG
+ACX.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ACX
+ENG.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ENG
+RED.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,RED
+MTS.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,MTS
+LOG.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,LOG
+COL.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,COL
+SCYR.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,SCYR
+VIS.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,VIS
+UNI.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,UNI
+IDR.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,IDR
+SLR.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,SLR
+ANE.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,ANE
+PUIG.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,PUIG
+FDR.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,FDR
+CIE.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,CIE
+MEL.MC,LSEG,ELEKTRON_DD,Equities sales,Equities,,no,09:00-17:35,,MEL
+SAN SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,SAN (Bloomberg)
+BBVA SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,BBVA (Bloomberg)
+ITX SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,ITX (Bloomberg)
+IBE SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,IBE (Bloomberg)
+TEF SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,TEF (Bloomberg)
+REP SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,REP (Bloomberg)
+CABK SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,CABK (Bloomberg)
+AMS SM Equity,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,AMS (Bloomberg)
+SX5E Index,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,SX5E (Bloomberg)
+IBEX Index,Bloomberg,//blp/mktdata,Equities sales,Equities,,no,09:00-17:35,,IBEX (Bloomberg)
+EUR=,LSEG,ELEKTRON_DD,FX,FX,,yes,07:00-22:00,,EUR/USD spot
+GBP=,LSEG,ELEKTRON_DD,FX,FX,,yes,07:00-22:00,,GBP/USD spot
+JPY=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,USD/JPY spot
+CHF=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,USD/CHF spot
+EURGBP=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/GBP spot
+EURCHF=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/CHF spot
+EURJPY=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/JPY spot
+EURSEK=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/SEK spot
+EURNOK=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/NOK spot
+EURPLN=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/PLN spot
+EUR1M=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 1M forward points
+EUR2M=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 2M forward points
+EUR3M=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 3M forward points
+EUR6M=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 6M forward points
+EUR9M=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 9M forward points
+EUR1Y=,LSEG,ELEKTRON_DD,FX,FX,,no,07:00-22:00,,EUR/USD 1Y forward points
+EURUSD Curncy,Bloomberg,//blp/mktdata,FX,FX,,no,07:00-22:00,,EUR/USD (Bloomberg)
+GBPUSD Curncy,Bloomberg,//blp/mktdata,FX,FX,,no,07:00-22:00,,GBP/USD (Bloomberg)
+EURGBP Curncy,Bloomberg,//blp/mktdata,FX,FX,,no,07:00-22:00,,EUR/GBP (Bloomberg)
+USDJPY Curncy,Bloomberg,//blp/mktdata,FX,FX,,no,07:00-22:00,,USD/JPY (Bloomberg)
+.V2TX,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,VSTOXX
+.VIX,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,VIX
+EURIBOR3MD=,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,3M Euribor fixing
+EURIBOR6MD=,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,6M Euribor fixing
+EUROSTR=,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,€STR
+EUR3MDEPO=,LSEG,ELEKTRON_DD,Risk,Risk,,no,,,EUR 3M deposit
+FGBLH7,LSEG,ELEKTRON_DD,Risk,Risk,,yes,,,Bund future Mar 2027
+FGBMH7,LSEG,ELEKTRON_DD,Risk,Risk,,yes,,,Bobl future Mar 2027
+V2X Index,Bloomberg,//blp/mktdata,Risk,Risk,,no,,,V2X (Bloomberg)
+VIX Index,Bloomberg,//blp/mktdata,Risk,Risk,,no,,,VIX (Bloomberg)
